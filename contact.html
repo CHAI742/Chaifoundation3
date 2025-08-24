@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Contact · CHAI Foundation</title>
+
+<style>
+:root{--brand:#006a60;--brand2:#00a78f;--ink:#123;--bg:#f7f9f8}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink)}
+header{background:#fff;border-bottom:1px solid #e8eeec;position:sticky;top:0;z-index:10}
+.header-inner{max-width:1000px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:12px 16px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:800}
+.brand img{width:32px;height:32px}
+nav a{display:inline-block;margin-left:14px;text-decoration:none;color:var(--ink);font-weight:700;padding:8px 10px;border-radius:10px}
+nav a:hover, nav a.active{background:#e8f6f3}
+.container{max-width:1000px;margin:auto;padding:20px}
+.hero{background:linear-gradient(140deg,#e8f6f3,#fff);border-bottom:1px solid #e8eeec}
+.hero .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:center;padding:28px 0}
+.hero h1{margin:.2em 0;font-size:clamp(26px,4vw,44px)}
+.lead{color:#4f6d65}
+.card{background:#fff;border:1px solid #e8eeec;border-radius:16px;box-shadow:0 8px 24px rgba(0,0,0,.06);padding:18px;margin:16px 0}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.kpi{text-align:center;background:#fff;border:1px solid #e8eeec;border-radius:14px;padding:12px}
+.kpi .n{font-size:24px;color:var(--brand);font-weight:900}
+.btn{display:inline-block;background:var(--brand);color:#fff;text-decoration:none;padding:10px 14px;border-radius:12px;font-weight:800}
+.btn.outline{background:transparent;color:var(--brand);border:2px solid var(--brand)}
+footer{border-top:1px solid #e8eeec;background:#fff;margin-top:28px}
+.footer-inner{max-width:1000px;margin:auto;padding:16px;color:#567}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.tiles{grid-template-columns:1fr}.kpis{grid-template-columns:repeat(2,1fr)}}
+</style>
+
+<link rel="icon" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='12' fill='#006a60'/><circle cx='32' cy='32' r='20' fill='#fff'/><circle cx='32' cy='32' r='10' fill='#006a60'/></svg>"/>
+</head>
+<body>
+<header>
+  <div class="header-inner">
+    <a class="brand" href="index.html"><img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='12' fill='#006a60'/><circle cx='32' cy='32' r='20' fill='#fff'/><circle cx='32' cy='32' r='10' fill='#006a60'/></svg>" alt="CHAI logo"/><span>CHAI Foundation</span></a>
+    
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="get-involved.html">Get Involved</a>
+      <a href="donate.html">Donate</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    
+  </div>
+</header>
+
+<section><div class="container">
+  <div class="card" id="form">
+    <h2>Contact</h2>
+    <p>Email us at <a href="mailto:info@chaifoundation.org">info@chaifoundation.org</a>. For partnerships, write “Partner” in the subject.</p>
+  </div>
+</div></section>
+
+<footer>
+  <div class="footer-inner">
+    <small>© 2025 CHAI — Coastal Homeless Action Initiative. <a href="privacy.html">Privacy</a></small>
+  </div>
+</footer>
+
+<script>
+(function(){
+  // highlight current page
+  const file = location.pathname.split('/').pop() || 'index.html';
+  document.querySelectorAll('nav a').forEach(a=>{
+    if(a.getAttribute('href')===file) a.classList.add('active');
+  });
+})();
+</script>
+
+</body></html>
